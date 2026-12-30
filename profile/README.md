@@ -3,7 +3,7 @@
 </p>
 
 Agio is an Auction House and accounting addon for **World of Warcraft: Forever**. It helps you to buy, sell and know how
-much gold you really make, in Spanish and in English.
+much gold you really make, in ten languages.
 
 | Project | What it is | State |
 | --- | --- | --- |
